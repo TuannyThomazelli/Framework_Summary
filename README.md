@@ -20,7 +20,7 @@ Repositório dedicado ao desenvolvimento da **Atividade 01 da Aula 03** da disci
 | **Vue.js** | Rafaela | [Repositório](https://github.com/senai-front-end/aula-frameworks-frontend/blob/main/Aulas/AULA%20-%2003/atividade-vue/vue-projeto.zip) |
 | **Angular** | Luís Felipe | [Repositório](https://github.com/LuisFelipeCorreia/jogo-da-velha) |
 | **Next.js** | João Alexandre | [Repositório](https://github.com/joaoalex4ndr3/Disciplina-framework-Frontend/tree/main/Aula3) |
-| **Projeto clonado**| Marco Antônio | [Angular](https://github.com/mocotoTonin/project_angular-)  [Next.js](https://github.com/mocotoTonin/project_next)  [Vue] (https://github.com/mocotoTonin/project_vue)  [React](https://github.com/mocotoTonin/project_react)|
+| **Projeto clonado**| Marco Antônio | [Angular](https://github.com/mocotoTonin/project_angular-)  [Next.js](https://github.com/mocotoTonin/project_next)  [Vue](https://github.com/mocotoTonin/project_vue)  [React](https://github.com/mocotoTonin/project_react)|
 
 ---
 
